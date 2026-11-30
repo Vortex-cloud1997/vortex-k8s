@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: ghcr.io/vortex-cloud1997/vortex-web:9864d390e799663b08160d7dbf9548e61a5aae01
+          image: ghcr.io/vortex-cloud1997/vortex-web:56e19ef83b3d58b6a6ee346733794ec50abf2528
           ports:
             - name: http
               containerPort: 80
